@@ -1,5 +1,5 @@
 # Olá, eu sou o José Kayky! 👋
-### Desenvolvedor Back-End | Python • SQL • C++
+### Desenvolvedor Back-End | Python • SQL • C++ • HTML • CSS • JavaScript
 
 <p align="left">
   <a href="https://www.linkedin.com/in/kayky-macedo-dev">
@@ -15,7 +15,7 @@
 ## 🦁 Sobre Mim
 Sou um desenvolvedor focado em construir o "motor" das aplicações. Gosto de trabalhar com lógica, automação e bancos de dados. Atualmente, estou aprimorando minhas habilidades em arquitetura de sistemas e performance.
 
-- 🛠️ **Habilidades:** Python para automação/dados e SQL para gestão de banco de dados.
+- 🛠️ **Habilidades:** Python para automação/dados, SQL para gestão de banco de dados e HTML, CSS e JavaScript para construir sites.
 - 🚀 **Objetivo:** Criar soluções escaláveis e eficientes.
 
 ---
@@ -27,7 +27,6 @@ Sou um desenvolvedor focado em construir o "motor" das aplicações. Gosto de tr
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=python" width="40" height="40" alt="Python" />
       <br>Python
-    </td>
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="SQL" />
@@ -41,8 +40,27 @@ Sou um desenvolvedor focado em construir o "motor" das aplicações. Gosto de tr
       <img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++" />
       <br>C++
     </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML" />
+      <br>HTML
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=css" width="40" height="40" alt="CSS" />
+      <br>CSS
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="JavaScript" />
+      <br>JavaScript
+    </td>
   </tr>
 </table>
+
+---
+
+## 📁 Projetos
+
+- **[controle-de-estoque](https://github.com/jkmacedo/controle-de-estoque):** sistema de controle de estoque em Python com CustomTkinter e MySQL, com login, senhas protegidas por bcrypt e dashboard.
+- **[Site-Artes-o](https://github.com/jkmacedo/Site-Artes-o):** site portfólio de um ateliê de crochê em HTML, CSS e JavaScript, com produtos vindos de planilha do Google e pedidos pelo WhatsApp.
 
 ---
 
